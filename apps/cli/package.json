@@ -22,7 +22,7 @@
   "dependencies": {
     "@openvault/api-contract": "workspace:*",
     "@openvault/server": "workspace:*",
-    "blendsdk": "5.68.1",
+    "blendsdk": "5.69.1",
     "yaml": "2.9.1",
     "zod": "4.6.7",
     "reflect-metadata": "0.2.2"
